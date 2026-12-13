@@ -22,3 +22,27 @@ sizes are left alone.
 | `font` | null: left as it is; a Pango description, families then size: `"Iosevka, Noto Sans 14"` |
 | `background`, `color`, `border` | null: left as it is |
 | `border_width`, `corner_r` | null: left as it is; pixels |
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
